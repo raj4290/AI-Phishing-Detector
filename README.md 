@@ -1,0 +1,37 @@
+AI Phishing Detector
+
+An AI-powered phishing email detection system built using Python, Flask, and Machine Learning.
+
+Features
+
+* Detects phishing emails
+* Machine Learning based classification
+* Risk scoring system
+* URL detection
+* Email analysis dashboard
+* History logging
+
+Technologies Used
+
+* Python
+* Flask
+* Pandas
+* Scikit-Learn
+* HTML/CSS
+
+Project Structure
+
+* app.py
+* model.py
+* dataset.csv
+* model.pkl
+* vectorizer.pkl
+* requirements.txt
+
+Future Improvements
+
+* Login System
+* SQLite Database
+* URL Reputation Checking
+* Advanced ML Models
+* Analytics Dashboard
